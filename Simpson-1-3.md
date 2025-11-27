@@ -6,6 +6,11 @@ Se espera un dato de tipo double, para lograr mayor precisión de 3 decimales o 
 **2. ¿Cuáles son los parámetros que recibe la función?**
 La función va a recibir el índice a (limite superior) y  b (limite inferior) y la ( función f(x) -> orden superior )
 
+FORMULA DE INTEGRACION ->
+
+<img width="788" height="162" alt="Captura de pantalla 2025-11-27 013400" src="https://github.com/user-attachments/assets/b51499b5-3fcf-42e1-bb34-2554f84dcdc3" />
+
+
 CODIGO EN SCALA 
 
 
