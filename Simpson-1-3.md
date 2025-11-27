@@ -2,8 +2,9 @@ La Regla de **1/3 de Simpson** es un método de integración numérica que aprox
 
 **1. El tipo de dato que devolverá la función integración**
 Se espera un dato de tipo double, para lograr mayor precisión de 3 decimales o más.
+
 **2. ¿Cuáles son los parámetros que recibe la función?**
-La función va a recibir el índice a (limite superior) y b (limite inferior) y la ( función f(x) -> orden superior )
+La función va a recibir el índice a (limite superior) y  b (limite inferior) y la ( función f(x) -> orden superior )
 
 CODIGO EN SCALA 
 
@@ -16,7 +17,7 @@ integracion(f, a, b): aplica la fórmula de Simpson para una función cualquiera
 FUNCION PARA CALCULAR ERROR ->
 errorAbs(exacto, aprox): calcula el error absoluto entre el valor real y el aproximado
 
-<img width="617" height="535" alt="image" src="https://github.com/user-attachments/assets/48c31006-f3af-4847-b83f-fe08b4a23106" />
+<img width="425" height="60" alt="image" src="https://github.com/user-attachments/assets/08a25411-bf44-4f89-808a-91d8428d37c4" />
 
 MAIN (Valores, funcione, presentación) -> 
 
@@ -27,7 +28,7 @@ SALIDA ->
 <img width="596" height="117" alt="image" src="https://github.com/user-attachments/assets/aefbf197-cbb8-4add-99d4-0345aa4cbf4f" />
 
 
-**CONCLUSION **
+**CONCLUSION**
 
 La implementación en Scala permitió aplicar correctamente la Regla de 1/3 de Simpson para aproximar integrales definidas. Se comprobó que la aproximación es bastante precisa al compararla con el valor exacto mediante el error absoluto. Este ejercicio demuestra la utilidad del método para integrar funciones que no pueden resolverse simbólicamente de forma sencilla.
 
